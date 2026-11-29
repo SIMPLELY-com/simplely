@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SIMPLELY — praktyczne e-booki i poradniki, które pomagają uporządkować codzienność.">
+  <title>SIMPLELY. — Mniej chaosu. Więcej możliwości.</title>
+  <style>
+    :root{
+      --ink:#171717; --muted:#71675f; --beige:#dcc5b0; --cream:#f7f3ef;
+      --paper:#fffdfa; --line:#e8ded5; --sand:#eee4db;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.55}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit;cursor:pointer}
+    .announcement{background:var(--ink);color:#fff;text-align:center;padding:9px 16px;font-size:11px;letter-spacing:.13em;text-transform:uppercase}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,253,250,.93);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{max-width:1160px;margin:auto;padding:18px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:850;font-size:25px;letter-spacing:-.07em}
+    .brand span{display:block;font-size:8px;letter-spacing:.32em;font-weight:500;color:var(--muted);margin-top:-3px}
+    .navlinks{display:flex;align-items:center;gap:30px;font-size:13px;color:#39332e}
+    .navlinks a:hover{opacity:.6}
+    .cart-btn{border:1px solid var(--ink);background:transparent;border-radius:99px;padding:10px 16px;font-size:12px}
+    .cart-btn b{display:inline-grid;place-items:center;background:var(--ink);color:#fff;width:19px;height:19px;border-radius:50%;margin-left:6px;font-size:10px}
+    .wrap{max-width:1160px;margin:auto;padding:0 28px}
+    .hero{padding:78px 0 82px;background:radial-gradient(ellipse at 80% 25%,#eee1d5 0,transparent 42%),linear-gradient(120deg,#f8f4f0,#fffdfa 60%)}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+    .eyebrow{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:700}
+    h1{font-family:var(--serif);font-weight:400;font-size:clamp(48px,7vw,83px);line-height:.98;letter-spacing:-.055em;margin:20px 0}
+    h1 em{font-style:italic;color:#9a7d66}
+    .lead{font-size:16px;color:#5e554e;max-width:460px;line-height:1.8}
+    .actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border-radius:3px;background:var(--ink);color:#fff;border:1px solid var(--ink);font-size:12px;font-weight:650;letter-spacing:.03em;transition:.2s}
+    .btn:hover{background:#3a332d;transform:translateY(-1px)}
+    .btn.secondary{background:transparent;color:var(--ink)}
+    .btn.secondary:hover{background:var(--sand)}
+    .fine{font-size:11px;color:var(--muted);margin-top:17px}
+    .hero-art{min-height:420px;position:relative;display:grid;place-items:center}
+    .halo{position:absolute;width:340px;height:340px;border-radius:50%;background:#eadbcf}
+    .book{position:relative;width:245px;height:330px;background:linear-gradient(135deg,#f7f1eb,#e7d8cc);box-shadow:20px 25px 45px #6d59432b;transform:rotate(-5deg);padding:28px 24px;display:flex;flex-direction:column;justify-content:space-between;border-left:9px solid #c7b19e}
+    .book:after{content:"";position:absolute;right:-7px;top:3px;bottom:3px;width:7px;background:#cfc1b5;transform:skewY(-2deg)}
+    .book-brand{font-size:12px;font-weight:850;letter-spacing:-.04em}
+    .book-title{font-family:var(--serif);font-size:34px;line-height:1.02;letter-spacing:-.04em}
+    .book-sub{font-size:10px;line-height:1.5;color:#64584e}
+    .book-foot{font-size:8px;letter-spacing:.16em;color:#78695e}
+    .float-note{position:absolute;right:0;bottom:45px;background:#fffdfa;padding:14px 18px;box-shadow:0 12px 35px #47372918;font-size:11px}
+    .float-note strong{display:block;font-size:17px}
+    .trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:19px 0}
+    .trust-row{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;color:#655b53;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+    section{padding:86px 0}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:34px}
+    h2{font-family:var(--serif);font-size:clamp(34px,4vw,49px);line-height:1.05;font-weight:400;letter-spacing:-.04em;margin:12px 0}
+    .section-copy{max-width:390px;color:var(--muted);font-size:13px}
+    .product-card{display:grid;grid-template-columns: .9fr 1.1fr;background:var(--cream);border:1px solid var(--line)}
+    .product-visual{min-height:440px;display:grid;place-items:center;background:linear-gradient(145deg,#eee4db,#f8f4ef);padding:35px}
+    .mini-book{width:220px;height:300px;background:linear-gradient(140deg,#fffaf5,#dfcbbb);border-left:8px solid #b99e88;box-shadow:18px 20px 40px #3e302522;padding:25px 22px;display:flex;flex-direction:column;justify-content:space-between;transform:rotate(3deg)}
+    .mini-book .book-title{font-size:29px}
+    .product-info{padding:55px 58px;display:flex;flex-direction:column;justify-content:center}
+    .tag{font-size:9px;text-transform:uppercase;letter-spacing:.18em;color:#8a705d;font-weight:750}
+    .product-info h3{font-family:var(--serif);font-weight:400;font-size:39px;line-height:1.05;margin:15px 0}
+    .product-info p{font-size:13px;color:var(--muted)}
+    .features{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0 28px}
+    .feature{font-size:11px;color:#4d443e;display:flex;gap:9px;align-items:flex-start}
+    .check{display:inline-grid;place-items:center;width:19px;height:19px;border-radius:50%;background:#e5d5c8;color:#332820;flex:none;font-size:11px}
+    .price-row{display:flex;align-items:baseline;gap:12px;margin-bottom:18px}
+    .price{font-size:30px;font-weight:750;letter-spacing:-.05em}
+    .price-note{font-size:10px;color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+    .about-block{background:var(--ink);color:#fff;padding:48px}
+    .about-block .eyebrow{color:#cbb6a5}
+    .about-block h2{font-size:42px}
+    .about-block p{color:#d0c8c1;font-size:13px}
+    .values{display:grid;gap:22px}
+    .value{border-bottom:1px solid var(--line);padding-bottom:18px}
+    .value strong{font-family:var(--serif);font-size:22px;font-weight:400}
+    .value p{font-size:12px;color:var(--muted);margin:6px 0 0}
+    .contact{background:var(--cream);text-align:center}
+    .contact p{max-width:500px;margin:0 auto 22px;color:var(--muted);font-size:13px}
+    footer{background:#171717;color:#fff;padding:34px 0}
+    .footer-row{display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
+    .footer-row small{color:#bdb3aa;font-size:10px}
+    .footer-links{display:flex;gap:20px;font-size:11px;color:#e4dbd4}
+    .demo-note{background:#f5eadf;border:1px solid #e4d0bf;padding:13px 16px;font-size:11px;color:#614d3d;margin:0 0 22px}
+    .toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);background:#171717;color:#fff;padding:12px 18px;font-size:12px;opacity:0;pointer-events:none;transition:.25s;z-index:50}
+    .toast.show{opacity:1;transform:translate(-50%,0)}
+    .cart-panel{position:fixed;inset:0 0 0 auto;width:min(390px,100%);background:#fffdfa;z-index:40;box-shadow:-15px 0 50px #0002;padding:25px;transform:translateX(105%);transition:.3s}
+    .cart-panel.open{transform:translateX(0)}
+    .cart-top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px}
+    .cart-top h3{font-family:var(--serif);font-size:28px;font-weight:400;margin:0}
+    .close{border:0;background:transparent;font-size:25px}
+    .cart-content{padding:20px 0;font-size:13px;color:var(--muted)}
+    .cart-line{display:flex;justify-content:space-between;gap:10px;color:var(--ink);padding:12px 0;border-bottom:1px solid var(--line)}
+    .cart-warning{font-size:11px;background:var(--cream);padding:13px;margin-top:20px;color:#65584e}
+    @media(max-width:760px){
+      .nav{padding:15px 18px}.navlinks{gap:13px}.navlinks a:nth-child(2),.navlinks a:nth-child(3){display:none}
+      .wrap{padding:0 19px}.hero{padding:55px 0 48px}.hero-grid,.product-card,.about-grid{grid-template-columns:1fr;gap:25px}
+      .hero-art{min-height:360px}.halo{width:285px;height:285px}.book{width:210px;height:285px}.float-note{right:2px;bottom:18px}
+      section{padding:62px 0}.section-head{display:block}.product-visual{min-height:360px}.product-info{padding:32px 25px}
+      .about-grid{gap:28px}.about-block{padding:32px 26px}.trust-row{justify-content:center;text-align:center}
+    }
+  </style>
+</head>
+<body>
+  <div class="announcement">Witaj w SIMPLELY. — mniej chaosu, więcej możliwości.</div>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="#start" aria-label="SIMPLELY strona główna">SIMPLELY.<span>PROSTE NARZĘDZIA NA CO DZIEŃ</span></a>
+      <div class="navlinks">
+        <a href="#produkt">Produkt</a><a href="#onas">O nas</a><a href="#kontakt">Kontakt</a>
+      </div>
+      <button class="cart-btn" id="openCart">Koszyk <b id="cartCount">0</b></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="start">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Cyfrowe poradniki • Proste rozwiązania</div>
+          <h1>Mniej chaosu.<br><em>Więcej możliwości.</em></h1>
+          <p class="lead">Praktyczne e-booki i narzędzia, które pomagają uporządkować codzienność — bez zbędnego komplikowania.</p>
+          <div class="actions">
+            <a class="btn" href="#produkt">Poznaj pierwszy e-book <span aria-hidden="true">&nbsp;↗</span></a>
+            <a class="btn secondary" href="#onas">Poznaj SIMPLELY</a>
+          </div>
+          <p class="fine">Małe kroki. Jasny plan. Więcej przestrzeni na to, co ważne.</p>
+        </div>
+        <div class="hero-art" aria-label="Wizualizacja okładki e-booka SIMPLELY">
+          <div class="halo"></div>
+          <div class="book">
+            <div class="book-brand">SIMPLELY.</div>
+            <div>
+              <div class="book-title">SYSTEM<br>PRODUKTYWNOŚCI</div>
+              <p class="book-sub">Prosty sposób na lepszą organizację nauki, czasu i codziennych obowiązków.</p>
+            </div>
+            <div class="book-foot">PLANUJ • DZIAŁAJ • ODPOCZYWAJ</div>
+          </div>
+          <div class="float-note">PIERWSZY PORADNIK<strong>12 stron</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust"><div class="wrap trust-row"><span>Praktyczne wskazówki</span><span>Prosty język</span><span>Do wykorzystania na co dzień</span><span>Format PDF</span></div></div>
+
+    <section id="produkt">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="eyebrow">Pierwszy produkt SIMPLELY</div><h2>Twój prosty start.</h2></div>
+          <p class="section-copy">Jeden poradnik, który pomoże Ci uporządkować zadania, zaplanować tydzień i znaleźć własny sposób na działanie.</p>
+        </div>
+        <div class="product-card">
+          <div class="product-visual">
+            <div class="mini-book">
+              <div class="book-brand">SIMPLELY.</div>
+              <div><div class="book-title">SYSTEM<br>PRODUKTYWNOŚCI</div><p class="book-sub">Prosty sposób na lepszą organizację nauki, czasu i codziennych obowiązków.</p></div>
+              <div class="book-foot">PORADNIK • WYDANIE 01</div>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="tag">E-book • PDF • 12 stron</div>
+            <h3>System<br>Produktywności</h3>
+            <p>Praktyczny poradnik o planowaniu dnia, nauce, priorytetach i budowaniu dobrych nawyków. W środku znajdziesz też planer tygodniowy i dzienny do samodzielnego wypełnienia.</p>
+            <div class="features">
+              <div class="feature"><span class="check">✓</span>Planowanie dnia i tygodnia</div>
+              <div class="feature"><span class="check">✓</span>Organizacja nauki</div>
+              <div class="feature"><span class="check">✓</span>Małe kroki i nawyki</div>
+              <div class="feature"><span class="check">✓</span>Gotowe strony do uzupełnienia</div>
+            </div>
+            <div class="price-row"><span class="price">15 zł</span><span class="price-note">cena przykładowa — sklep demonstracyjny</span></div>
+            <div class="actions">
+              <button class="btn" id="addToCart">Dodaj do koszyka</button>
+              <a class="btn secondary" href="assets/SIMPLELY_System_Produktywnosci.pdf" download>Pobierz wersję demonstracyjną</a>
+            </div>
+            <p class="fine">Przycisk pobierania udostępnia przykładowy plik PDF. Zakup i płatności nie są w tej wersji aktywne.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="onas">
+      <div class="wrap about-grid">
+        <div class="about-block">
+          <div class="eyebrow">Poznaj naszą ideę</div>
+          <h2>Prościej nie znaczy mniej.</h2>
+          <p>SIMPLELY powstało wokół prostej myśli: dobre narzędzia powinny ułatwiać codzienne życie, a nie dodawać kolejnych rzeczy do zrobienia.</p>
+          <p>Tworzymy krótkie, praktyczne materiały, które możesz dopasować do własnego rytmu.</p>
+        </div>
+        <div class="values">
+          <div class="value"><strong>Prostota</strong><p>Przejrzyste treści, konkretne wskazówki i czytelny układ.</p></div>
+          <div class="value"><strong>Praktyczność</strong><p>Pomysły, które można wypróbować w codziennych sytuacjach.</p></div>
+          <div class="value"><strong>Elastyczność</strong><p>Nie ma jednego idealnego planu — wybierz to, co działa dla Ciebie.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="kontakt">
+      <div class="wrap">
+        <div class="eyebrow">Masz pytanie?</div>
+        <h2>Porozmawiajmy prosto.</h2>
+        <p>To demonstracyjna wersja sklepu. Przed uruchomieniem sprzedaży właściciel strony powinien dodać prawdziwe dane kontaktowe oraz informacje wymagane dla sprzedaży produktów cyfrowych.</p>
+        <a class="btn secondary" href="#start">Wróć na górę ↑</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <div><div class="brand">SIMPLELY.</div><small>Mniej chaosu. Więcej możliwości.</small></div>
+      <div class="footer-links"><a href="#produkt">Produkt</a><a href="#onas">O nas</a><a href="#kontakt">Kontakt</a></div>
+      <small>© <span id="year"></span> SIMPLELY. Wersja demonstracyjna.</small>
+    </div>
+  </footer>
+
+  <aside class="cart-panel" id="cartPanel" aria-label="Koszyk" aria-hidden="true">
+    <div class="cart-top"><h3>Twój koszyk</h3><button class="close" id="closeCart" aria-label="Zamknij koszyk">×</button></div>
+    <div class="cart-content" id="cartContent">Twój koszyk jest pusty.</div>
+    <div class="cart-warning">To tylko podgląd działania sklepu. Nie można tutaj złożyć zamówienia ani dokonać płatności.</div>
+  </aside>
+  <div class="toast" id="toast" role="status">Dodano produkt do koszyka.</div>
+
+  <script>
+    const panel = document.getElementById('cartPanel');
+    const count = document.getElementById('cartCount');
+    const content = document.getElementById('cartContent');
+    const toast = document.getElementById('toast');
+    let items = 0;
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function showCart(open){
+      panel.classList.toggle('open', open);
+      panel.setAttribute('aria-hidden', String(!open));
+    }
+    document.getElementById('openCart').addEventListener('click',()=>showCart(true));
+    document.getElementById('closeCart').addEventListener('click',()=>showCart(false));
+    document.getElementById('addToCart').addEventListener('click',()=>{
+      items = Math.min(items + 1, 99);
+      count.textContent = items;
+      content.innerHTML = `<div class="cart-line"><span>System Produktywności<br><small>E-book PDF</small></span><strong>${items} × 15 zł</strong></div><p style="margin-top:18px;color:#171717"><strong>Razem: ${items * 15} zł</strong></p>`;
+      toast.classList.add('show');
+      window.setTimeout(()=>toast.classList.remove('show'),1800);
+    });
+  </script>
+</body>
+</html>
