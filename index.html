@@ -2,355 +2,796 @@
 <!DOCTYPE html>
 <html lang="pl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#f5f0e7">
-<meta name="description" content="SIMPLELY — Less chaos. More clarity.">
-<title>SIMPLELY — Less chaos. More clarity.</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f0e7">
+  <meta name="description" content="SIMPLELY — Less chaos. More clarity. E-booki o produktywności, motywacji i dyscyplinie.">
+  <title>SIMPLELY — Less chaos. More clarity.</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
-<style>
-:root {
-  --cream:#f5f0e7;
-  --paper:#fffaf3;
-  --ink:#25231f;
-  --gold:#b79b75;
-  --line:#dfd4c5;
-  --muted:#777166;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif}
-a{color:inherit;text-decoration:none}
-.announcement{padding:12px;text-align:center;background:var(--ink);color:white;font-size:10px;letter-spacing:3px}
-header{max-width:1250px;margin:auto;padding:25px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
-.logo{font-size:25px;font-weight:600;letter-spacing:6px}
-nav{display:flex;gap:22px;font-size:11px;flex-wrap:wrap}
-nav a:hover,.footer-links a:hover{color:var(--gold)}
-h1,h2,h3{font-family:"Playfair Display",serif;font-weight:500}
-.eyebrow{color:#a5855e;font-size:10px;letter-spacing:4px;text-transform:uppercase}
-.hero{max-width:1250px;margin:auto;padding:85px 6%;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:55px}
-h1{font-size:clamp(52px,7vw,88px);line-height:1.05;margin:24px 0}
-.hero p{max-width:450px;color:var(--muted);font-size:14px;line-height:2;margin-bottom:30px}
-.hero-image img{width:100%;height:480px;object-fit:cover;display:block}
-.button{display:inline-block;padding:16px 27px;background:var(--ink);color:white;font-size:10px;letter-spacing:2px;text-transform:uppercase;transition:.25s;border:0;cursor:pointer}
-.button:hover{background:#79664d;transform:translateY(-2px)}
-.products,.reviews,.faq,.videos{padding:90px 6%;background:var(--paper)}
-.section-inner{max-width:1150px;margin:auto}
-.section-heading{text-align:center;margin-bottom:55px}
-.section-heading h2{font-size:clamp(36px,5vw,54px);margin-top:15px}
-.section-heading p{margin-top:12px;color:var(--muted);font-size:13px}
-.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
-.product-card{background:var(--cream);border:1px solid var(--line);padding:18px;transition:.3s}
-.product-card:hover{transform:translateY(-7px);box-shadow:0 15px 35px #25231f12}
-.cover{height:290px;display:flex;align-items:center;justify-content:center;padding:20px;background:#e5d7c4}
-.cover-inner{width:78%;height:90%;padding:25px 15px;display:flex;flex-direction:column;justify-content:space-between;text-align:center;align-items:center;background:#f8f2e8;border:1px solid #d5c4ac;box-shadow:8px 12px 20px #6f5a4433}
-.cover-brand{font-size:9px;letter-spacing:4px}
-.cover-inner strong{font-family:"Playfair Display",serif;font-size:29px;font-weight:500;line-height:1.15}
-.cover-inner small{font-size:8px;letter-spacing:2px}
-.cover.motivation{background:#c9b49b}
-.cover.motivation .cover-inner{background:#e9d8c3}
-.cover.discipline{background:#a99a85}
-.cover.discipline .cover-inner{background:#d7c7b1}
-.product-card h3{font-size:25px;margin:22px 0 10px}
-.product-card p{color:var(--muted);font-size:12px;line-height:1.9;min-height:70px}
-.product-tag{display:inline-block;margin-top:15px;color:#8c7557;font-size:9px;letter-spacing:2px;text-transform:uppercase}
-.price{font-family:"Playfair Display",serif;font-size:27px;margin:17px 0}
-.demo-note{margin:30px auto 0;max-width:700px;text-align:center;color:var(--muted);font-size:11px;line-height:1.8}
-.why{padding:90px 6%;background:#eee5d9}
-.why-grid{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:35px;text-align:center}
-.why-item{padding:25px 15px}
-.number{color:var(--gold);font-family:"Playfair Display",serif;font-size:34px}
-.why-item h3{font-size:24px;margin:15px 0 10px}
-.why-item p{font-size:12px;color:var(--muted);line-height:1.9}
-.mindset{display:grid;grid-template-columns:1fr 1fr;background:#e9ddce}
-.mindset img{width:100%;height:480px;object-fit:cover;display:block}
-.mindset-content{padding:70px 10%;display:flex;flex-direction:column;justify-content:center}
-.mindset-content h2{font-size:clamp(38px,5vw,58px);line-height:1.15;margin:20px 0}
-.mindset-content p{color:#655f55;font-size:13px;line-height:2;margin-bottom:28px}
-.video-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:25px;max-width:1000px;margin:auto}
-.video-card{background:var(--cream);border:1px solid var(--line);overflow:hidden}
-.video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#25231f}
-.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.video-info{padding:22px}
-.video-info h3{font-size:25px;margin:10px 0}
-.video-info p{color:var(--muted);font-size:12px;line-height:1.8}
-.review-grid{max-width:1000px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.review-card{padding:30px 25px;background:var(--cream);border:1px solid var(--line)}
-.review-card p{color:#655f55;font-size:13px;line-height:1.9;margin:15px 0}
-.review-card strong{font-family:"Playfair Display",serif;font-size:17px;font-weight:500}
-.review-label{color:#8c7557;font-size:9px;letter-spacing:1px;text-transform:uppercase}
-.review-disclaimer{text-align:center;color:var(--muted);font-size:10px;margin-top:25px}
-.quote{padding:90px 6%;text-align:center;background:#eee5d9}
-.quote h2{max-width:750px;margin:20px auto;font-size:clamp(35px,5vw,55px);line-height:1.2}
-.quote p{color:var(--muted);font-size:12px;letter-spacing:2px}
-.faq-list{max-width:800px;margin:auto}
-.faq-item{border-bottom:1px solid var(--line);padding:22px 0}
-.faq-item summary{cursor:pointer;list-style:none;font-family:"Playfair Display",serif;font-size:21px;display:flex;justify-content:space-between;gap:20px}
-.faq-item summary::-webkit-details-marker{display:none}
-.faq-item summary::after{content:"+";color:var(--gold);font-family:"DM Sans",sans-serif}
-.faq-item[open] summary::after{content:"−"}
-.faq-item p{color:var(--muted);font-size:13px;line-height:1.9;padding-top:15px;max-width:700px}
-.about{max-width:850px;margin:auto;padding:85px 6%;text-align:center}
-.about h2{font-size:44px;margin:18px 0}
-.about p{color:var(--muted);font-size:13px;line-height:2}
-footer{background:var(--ink);color:var(--cream);padding:55px 6% 25px;text-align:center}
-footer .logo{font-size:22px}
-footer p{color:#c0b6a8;font-size:10px;letter-spacing:2px;margin-top:17px}
-.footer-links{display:flex;justify-content:center;gap:25px;margin:30px 0;font-size:11px;flex-wrap:wrap}
-.copyright{border-top:1px solid #514b43;padding-top:22px;letter-spacing:1px}
-@media(max-width:800px){
- .hero{grid-template-columns:1fr;text-align:center;padding:65px 7%}
- .hero p{margin-left:auto;margin-right:auto}
- .hero-image img{height:330px}
- .product-grid{grid-template-columns:1fr;max-width:430px;margin:auto}
- .why-grid,.review-grid{grid-template-columns:1fr;gap:10px}
- .mindset{grid-template-columns:1fr}
- .mindset img{height:330px}
- .mindset-content{padding:55px 8%}
- .video-grid{grid-template-columns:1fr}
-}
-@media(max-width:500px){
- header{padding:20px 5%;flex-wrap:wrap;gap:18px}
- .logo{font-size:20px}
- nav{gap:14px;font-size:10px}
- .hero{padding:55px 6%}
- .hero-image img{height:260px}
- .products,.why,.reviews,.faq,.videos{padding:65px 6%}
- .footer-links{gap:18px}
-}
-</style>
+  <style>
+    :root {
+      --cream: #f5f0e7;
+      --white: #fffdf9;
+      --black: #25231f;
+      --gold: #b7a58b;
+      --champagne: #d8c6a7;
+      --gray: #77736c;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--cream);
+      color: var(--black);
+      font-family: "DM Sans", sans-serif;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .announcement {
+      background: var(--black);
+      color: white;
+      text-align: center;
+      padding: 9px 15px;
+      font-size: 11px;
+      letter-spacing: 2px;
+    }
+
+    header {
+      width: 100%;
+      padding: 22px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(37,35,31,.1);
+      background: var(--cream);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: 700;
+      letter-spacing: 5px;
+    }
+
+    nav {
+      display: flex;
+      gap: 25px;
+      align-items: center;
+    }
+
+    nav a {
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      transition: .2s;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      min-height: 660px;
+      padding: 90px 8%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 55px;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      font-size: 11px;
+      letter-spacing: 3px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    h1, h2, h3 {
+      font-family: "Playfair Display", serif;
+      font-weight: 500;
+    }
+
+    h1 {
+      font-size: clamp(48px, 6vw, 78px);
+      line-height: 1.08;
+      margin-bottom: 25px;
+    }
+
+    .hero p {
+      max-width: 440px;
+      color: var(--gray);
+      font-size: 15px;
+      margin-bottom: 32px;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--black);
+      color: white;
+      padding: 15px 27px;
+      font-size: 11px;
+      letter-spacing: 2px;
+      border: 1px solid var(--black);
+      transition: .25s;
+      cursor: pointer;
+    }
+
+    .button:hover {
+      background: transparent;
+      color: var(--black);
+    }
+
+    .hero-image {
+      height: 480px;
+      background:
+        linear-gradient(rgba(0,0,0,.05), rgba(0,0,0,.05)),
+        url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85");
+      background-size: cover;
+      background-position: center;
+    }
+
+    .section {
+      padding: 100px 8%;
+    }
+
+    .section-heading {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 55px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(35px, 4vw, 49px);
+      margin-bottom: 15px;
+    }
+
+    .section-heading p {
+      color: var(--gray);
+      font-size: 14px;
+    }
+
+    .products {
+      background: var(--white);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .product-card {
+      background: var(--cream);
+      padding: 18px;
+      transition: transform .25s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .product-cover {
+      min-height: 260px;
+      padding: 30px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: #e5dccd;
+      margin-bottom: 23px;
+      border: 1px solid rgba(37,35,31,.08);
+    }
+
+    .product-cover.dark {
+      background: #292722;
+      color: #f5f0e7;
+    }
+
+    .product-cover h3 {
+      font-size: 29px;
+      line-height: 1.2;
+      max-width: 240px;
+    }
+
+    .product-cover span {
+      font-size: 9px;
+      letter-spacing: 3px;
+      margin-bottom: 20px;
+    }
+
+    .product-tag {
+      color: var(--gold);
+      font-size: 10px;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .product-card h3 {
+      font-size: 25px;
+      margin-bottom: 9px;
+    }
+
+    .product-card p {
+      color: var(--gray);
+      font-size: 13px;
+      min-height: 62px;
+      margin-bottom: 15px;
+    }
+
+    .price {
+      font-size: 17px;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .product-card .button {
+      width: 100%;
+      text-align: center;
+    }
+
+    .demo-note {
+      text-align: center;
+      color: var(--gray);
+      font-size: 11px;
+      margin-top: 30px;
+    }
+
+    .videos {
+      background: var(--cream);
+    }
+
+    .video-grid {
+      max-width: 950px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 25px;
+    }
+
+    .video-card {
+      background: var(--white);
+      padding: 15px;
+    }
+
+    .video-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #25231f;
+    }
+
+    .video-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .video-info {
+      padding: 18px 5px 5px;
+    }
+
+    .video-info h3 {
+      font-size: 24px;
+      margin: 5px 0;
+    }
+
+    .video-info p {
+      color: var(--gray);
+      font-size: 13px;
+    }
+
+    .why {
+      background: var(--black);
+      color: var(--cream);
+    }
+
+    .why .section-heading p {
+      color: #c4beb3;
+    }
+
+    .benefits {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 35px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .benefit {
+      text-align: center;
+      padding: 25px;
+      border-top: 1px solid var(--gold);
+    }
+
+    .benefit h3 {
+      font-size: 25px;
+      margin: 18px 0 10px;
+    }
+
+    .benefit p {
+      color: #c4beb3;
+      font-size: 13px;
+    }
+
+    .mindset {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .mindset-image {
+      height: 430px;
+      background: url("https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=85") center/cover;
+    }
+
+    .mindset h2 {
+      font-size: 45px;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .mindset p {
+      color: var(--gray);
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .quote {
+      background: #e8dfd1;
+      text-align: center;
+      padding: 100px 10%;
+    }
+
+    .quote h2 {
+      max-width: 850px;
+      margin: auto;
+      font-size: clamp(30px, 4vw, 48px);
+      line-height: 1.3;
+    }
+
+    .quote span {
+      display: block;
+      color: var(--gold);
+      font-size: 10px;
+      letter-spacing: 3px;
+      margin-top: 25px;
+    }
+
+    .faq {
+      background: var(--white);
+    }
+
+    .faq-list {
+      max-width: 750px;
+      margin: auto;
+    }
+
+    .faq-item {
+      padding: 22px 0;
+      border-bottom: 1px solid #ded8ce;
+    }
+
+    .faq-item h3 {
+      font-size: 21px;
+      margin-bottom: 8px;
+    }
+
+    .faq-item p {
+      color: var(--gray);
+      font-size: 14px;
+    }
+
+    .about {
+      text-align: center;
+      max-width: 750px;
+      margin: auto;
+    }
+
+    .about h2 {
+      font-size: 45px;
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      color: var(--gray);
+      font-size: 14px;
+    }
+
+    footer {
+      background: var(--black);
+      color: var(--cream);
+      padding: 55px 8%;
+      text-align: center;
+    }
+
+    footer .logo {
+      margin-bottom: 15px;
+    }
+
+    footer p {
+      color: #c4beb3;
+      font-size: 12px;
+      margin-top: 10px;
+    }
+
+    footer .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 22px;
+      margin: 25px 0;
+    }
+
+    footer .footer-links a {
+      font-size: 11px;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 800px) {
+      header {
+        flex-direction: column;
+        gap: 17px;
+      }
+
+      nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 13px 18px;
+      }
+
+      nav a {
+        font-size: 10px;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 65px 7%;
+      }
+
+      .hero-image {
+        height: 330px;
+      }
+
+      .product-grid,
+      .benefits {
+        grid-template-columns: 1fr;
+      }
+
+      .mindset {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .mindset-image {
+        height: 300px;
+      }
+
+      .section {
+        padding: 75px 7%;
+      }
+    }
+  </style>
 </head>
 
 <body>
-<div class="announcement">SIMPLE IDEAS. BETTER EVERYDAY.</div>
 
-<header>
-  <a class="logo" href="#">SIMPLELY</a>
-  <nav>
-    <a href="#">HOME</a>
-    <a href="#produkty">PRODUKTY</a>
-    <a href="#videos">VIDEOS</a>
-    <a href="#dlaczego">DLACZEGO MY</a>
-    <a href="#faq">FAQ</a>
-    <a href="#onas">O MARCE</a>
-  </nav>
-</header>
-
-<main>
-<section class="hero">
-  <div>
-    <div class="eyebrow">A simpler way to live</div>
-    <h1>Less chaos.<br>More clarity.</h1>
-    <p>Proste narzędzia, które pomagają budować dobre nawyki, rozwijać dyscyplinę i realizować własne cele. Zacznij zmieniać swoją codzienność małymi krokami.</p>
-    <a class="button" href="#produkty">Odkryj kolekcję →</a>
-  </div>
-  <div class="hero-image">
-    <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85" alt="Minimalistyczne miejsce do pracy">
-  </div>
-</section>
-
-<section class="products" id="produkty">
-<div class="section-inner">
-  <div class="section-heading">
-    <div class="eyebrow">The SIMPLELY collection</div>
-    <h2>Invest in yourself.</h2>
-    <p>Wiedza, która pomaga zmieniać codzienność.</p>
+  <div class="announcement">
+    LESS CHAOS. MORE CLARITY.
   </div>
 
-  <div class="product-grid">
-    <article class="product-card">
-      <div class="cover"><div class="cover-inner">
-        <span class="cover-brand">SIMPLELY</span>
-        <strong>System<br>Produktywności</strong>
-        <small>PLAN. ORGANIZUJ. DZIAŁAJ.</small>
-      </div></div>
-      <span class="product-tag">Produktywność</span>
-      <h3>System Produktywności</h3>
-      <p>Praktyczny przewodnik, który pomoże Ci lepiej planować, organizować naukę i codzienne zadania.</p>
-      <div class="price">15 zł</div>
-      <a class="button" href="SIMPLELY_System_Produktywnosci.pdf" download>Pobierz e-book</a>
-    </article>
+  <header>
+    <a href="#home" class="logo">SIMPLELY</a>
 
-    <article class="product-card">
-      <div class="cover motivation"><div class="cover-inner">
-        <span class="cover-brand">SIMPLELY</span>
-        <strong>Motywacja<br>na Co Dzień</strong>
-        <small>SMALL STEPS. BIG CHANGES.</small>
-      </div></div>
-      <span class="product-tag">Motywacja</span>
-      <h3>Motywacja na Co Dzień</h3>
-      <p>Inspirujące wskazówki, które pomogą Ci odnaleźć energię do działania i realizować własne cele.</p>
-      <div class="price">15 zł</div>
-      <a class="button" href="SIMPLELY_Motywacja_na_Co_Dzien.pdf" download>Pobierz e-book</a>
-    </article>
+    <nav>
+      <a href="#home">HOME</a>
+      <a href="#produkty">PRODUKTY</a>
+      <a href="#videos">VIDEOS</a>
+      <a href="#dlaczego">DLACZEGO MY</a>
+      <a href="#faq">FAQ</a>
+      <a href="#about">O MARCE</a>
+    </nav>
+  </header>
 
-    <article class="product-card">
-      <div class="cover discipline"><div class="cover-inner">
-        <span class="cover-brand">SIMPLELY</span>
-        <strong>Dyscyplina<br>to Wolność</strong>
-        <small>FOCUS. CONSISTENCY. GROWTH.</small>
-      </div></div>
-      <span class="product-tag">Dyscyplina</span>
-      <h3>Dyscyplina to Wolność</h3>
-      <p>Poznaj sposoby budowania nawyków, systematyczności i lepszej organizacji własnego czasu.</p>
-      <div class="price">15 zł</div>
-      <a class="button" href="SIMPLELY_Dyscyplina_to_Wolnosc.pdf" download>Pobierz e-book</a>
-    </article>
-  </div>
-  <p class="demo-note">To demonstracyjna wersja sklepu. Widoczne ceny są przykładowe, a przyciski pobierają pliki PDF bez obsługi płatności.</p>
-</div>
-</section>
+  <main>
+    <section class="hero" id="home">
+      <div>
+        <div class="eyebrow">THE ART OF SIMPLICITY</div>
+        <h1>Make space for what matters.</h1>
+        <p>
+          Mniej chaosu. Więcej kontroli. Odkryj proste sposoby
+          na lepszą organizację, motywację i codzienny rozwój.
+        </p>
+        <a href="#produkty" class="button">ODKRYJ E-BOOKI</a>
+      </div>
 
-<section class="videos" id="videos">
-<div class="section-inner">
-  <div class="section-heading">
-    <div class="eyebrow">SIMPLELY MEDIA</div>
-    <h2>Videos that inspire.</h2>
-    <p>Filmy, które motywują do działania i rozwoju.</p>
-  </div>
+      <div class="hero-image"></div>
+    </section>
 
-  <div class="video-grid" id="videoGrid"></div>
+    <section class="section products" id="produkty">
+      <div class="section-heading">
+        <div class="eyebrow">THE SIMPLELY COLLECTION</div>
+        <h2>Small steps. Big changes.</h2>
+        <p>
+          Praktyczne materiały, które pomogą Ci uporządkować
+          codzienność i pracować nad sobą.
+        </p>
+      </div>
 
-  <p class="demo-note">Nowe filmy możesz dodawać, edytując listę videos w kodzie strony.</p>
-</div>
-</section>
+      <div class="product-grid">
 
-<section class="why" id="dlaczego">
-  <div class="section-heading">
-    <div class="eyebrow">The SIMPLELY approach</div>
-    <h2>Dlaczego SIMPLELY?</h2>
-    <p>Proste podejście do codziennego rozwoju.</p>
-  </div>
-  <div class="why-grid">
-    <div class="why-item"><div class="number">01</div><h3>Prostota</h3><p>Bez zbędnych komplikacji. Konkretne pomysły, które łatwo zrozumieć.</p></div>
-    <div class="why-item"><div class="number">02</div><h3>Praktyczność</h3><p>Wskazówki, które możesz wykorzystać w nauce i codziennym życiu.</p></div>
-    <div class="why-item"><div class="number">03</div><h3>Rozwój</h3><p>Małe kroki, dobre nawyki i konsekwentne działanie każdego dnia.</p></div>
-  </div>
-</section>
+        <article class="product-card">
+          <div class="product-cover dark">
+            <span>SIMPLELY COLLECTION</span>
+            <h3>System Produktywności</h3>
+          </div>
+          <span class="product-tag">01 — PRODUCTIVITY</span>
+          <h3>System Produktywności</h3>
+          <p>
+            Poznaj sposoby na lepszą organizację czasu,
+            planowanie zadań i codzienną efektywność.
+          </p>
+          <div class="price">15 zł</div>
+          <a class="button" href="SIMPLELY_System_Produktywnosci.pdf" download>
+            POBIERZ E-BOOK
+          </a>
+        </article>
 
-<section class="mindset">
-  <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=85" alt="Górski krajobraz" loading="lazy">
-  <div class="mindset-content">
-    <div class="eyebrow">SIMPLELY mindset</div>
-    <h2>Małe kroki.<br>Wielkie zmiany.</h2>
-    <p>Nie musisz robić wszystkiego od razu. Nie musisz być idealny. Wystarczy, że zaczniesz i będziesz konsekwentnie pracować nad tym, co jest dla Ciebie ważne.</p>
-    <a class="button" href="#produkty">Zacznij od dziś →</a>
-  </div>
-</section>
+        <article class="product-card">
+          <div class="product-cover">
+            <span>SIMPLELY COLLECTION</span>
+            <h3>Motywacja na Co Dzień</h3>
+          </div>
+          <span class="product-tag">02 — MOTIVATION</span>
+          <h3>Motywacja na Co Dzień</h3>
+          <p>
+            Zbuduj pozytywne nastawienie i naucz się
+            konsekwentnie realizować swoje cele.
+          </p>
+          <div class="price">15 zł</div>
+          <a class="button" href="SIMPLELY_Motywacja_na_Co_Dzien.pdf" download>
+            POBIERZ E-BOOK
+          </a>
+        </article>
 
-<section class="reviews">
-  <div class="section-heading">
-    <div class="eyebrow">Community</div>
-    <h2>Głos naszej społeczności.</h2>
-    <p>Przykładowe wypowiedzi pokazujące wygląd sekcji opinii.</p>
-  </div>
-  <div class="review-grid">
-    <article class="review-card"><div class="review-label">Przykładowa opinia</div><p>„Najważniejsze zmiany zaczynają się od małych kroków. Właśnie na tym skupia się SIMPLELY.”</p><strong>Przykładowy użytkownik</strong></article>
-    <article class="review-card"><div class="review-label">Przykładowa opinia</div><p>„Prosty przekaz i konkretne podejście do organizacji codziennych zadań.”</p><strong>Przykładowy użytkownik</strong></article>
-    <article class="review-card"><div class="review-label">Przykładowa opinia</div><p>„Dyscyplina nie musi oznaczać perfekcji. Liczy się regularne działanie.”</p><strong>Przykładowy użytkownik</strong></article>
-  </div>
-  <p class="review-disclaimer">Powyższe wypowiedzi są tekstami demonstracyjnymi, a nie prawdziwymi opiniami klientów.</p>
-</section>
+        <article class="product-card">
+          <div class="product-cover dark">
+            <span>SIMPLELY COLLECTION</span>
+            <h3>Dyscyplina to Wolność</h3>
+          </div>
+          <span class="product-tag">03 — DISCIPLINE</span>
+          <h3>Dyscyplina to Wolność</h3>
+          <p>
+            Dowiedz się, jak budować dobre nawyki
+            i działać nawet wtedy, gdy brakuje motywacji.
+          </p>
+          <div class="price">15 zł</div>
+          <a class="button" href="SIMPLELY_Dyscyplina_to_Wolnosc.pdf" download>
+            POBIERZ E-BOOK
+          </a>
+        </article>
 
-<section class="quote">
-  <div class="eyebrow">A thought to remember</div>
-  <h2>„Nie czekaj na idealny moment. Zacznij od tego, co masz.”</h2>
-  <p>YOUR JOURNEY. YOUR PACE.</p>
-</section>
+      </div>
 
-<section class="faq" id="faq">
-  <div class="section-heading">
-    <div class="eyebrow">Need to know</div>
-    <h2>Najczęstsze pytania.</h2>
-    <p>Wszystko, co warto wiedzieć o materiałach SIMPLELY.</p>
-  </div>
-  <div class="faq-list">
-    <details class="faq-item"><summary>Czym są e-booki SIMPLELY?</summary><p>To materiały cyfrowe w formacie PDF dotyczące produktywności, motywacji, budowania nawyków i dyscypliny.</p></details>
-    <details class="faq-item"><summary>Jak pobrać e-book?</summary><p>W tej wersji demonstracyjnej wystarczy kliknąć przycisk „Pobierz e-book” pod wybranym produktem.</p></details>
-    <details class="faq-item"><summary>Na jakim urządzeniu otworzę PDF?</summary><p>Pliki PDF można otwierać na większości telefonów, tabletów i komputerów za pomocą czytnika PDF.</p></details>
-    <details class="faq-item"><summary>Czy sklep obsługuje płatności?</summary><p>Nie. Obecna strona jest wersją demonstracyjną. Nie przyjmuje zamówień ani płatności.</p></details>
-    <details class="faq-item"><summary>Czy mogę korzystać z e-booków we własnym tempie?</summary><p>Tak. Możesz czytać materiały we własnym tempie i wracać do wybranych fragmentów, kiedy chcesz.</p></details>
-  </div>
-</section>
+      <p class="demo-note">
+        Ceny mają charakter demonstracyjny. Strona nie obsługuje jeszcze płatności.
+      </p>
+    </section>
 
-<section class="about" id="onas">
-  <div class="eyebrow">About SIMPLELY</div>
-  <h2>Mniej, ale lepiej.</h2>
-  <p>SIMPLELY powstało z prostej idei: rozwój osobisty nie musi być skomplikowany. Tworzymy praktyczne materiały, które pomagają lepiej organizować czas, budować nawyki i świadomie pracować nad własnymi celami.<br><br>Mniej chaosu. Więcej jasności. Więcej działania.</p>
-</section>
-</main>
+    <section class="section videos" id="videos">
+      <div class="section-heading">
+        <div class="eyebrow">SIMPLELY MEDIA</div>
+        <h2>Videos that inspire.</h2>
+        <p>
+          Filmy, które motywują do działania i rozwoju.
+        </p>
+      </div>
 
-<footer>
-  <div class="logo">SIMPLELY</div>
-  <p>LESS CHAOS. MORE CLARITY.</p>
-  <div class="footer-links">
-    <a href="#">HOME</a><a href="#produkty">PRODUKTY</a><a href="#videos">VIDEOS</a><a href="#dlaczego">DLACZEGO MY</a><a href="#faq">FAQ</a><a href="#onas">O MARCE</a>
-  </div>
-  <p class="copyright">© 2026 SIMPLELY. Wszystkie prawa zastrzeżone.</p>
-</footer>
+      <div class="video-grid" id="videoGrid"></div>
 
-<script>
-/*
-  DODAWANIE FILMÓW:
-  1. Skopiuj link filmu z YouTube.
-  2. Znajdź w linku ID filmu.
-  3. Wklej ID w pole id poniżej.
-  4. Wpisz tytuł i opis.
+      <p class="demo-note">
+        SIMPLELY — inspiracja do codziennego rozwoju.
+      </p>
+    </section>
 
-  Przykładowy link:
-  https://www.youtube.com/watch?v=abcdefghijk
-  ID: abcdefghijk
-*/
+    <section class="section why" id="dlaczego">
+      <div class="section-heading">
+        <div class="eyebrow">WHY SIMPLELY</div>
+        <h2>Less, but better.</h2>
+        <p>
+          Nie potrzebujesz skomplikowanych metod.
+          Potrzebujesz prostego planu i konsekwencji.
+        </p>
+      </div>
 
-const videos = [
-  {
-    id: "8atK0pF4oJY",
-    title: "SIMPLELY — DISCIPLINE",
-    description: "
-DISCIPLINE | An Animated Short Film."
-  }
-];
+      <div class="benefits">
+        <div class="benefit">
+          <h3>01. Clarity</h3>
+          <p>Uporządkuj myśli, cele i codzienne obowiązki.</p>
+        </div>
 
-const videoGrid = document.getElementById("videoGrid");
+        <div class="benefit">
+          <h3>02. Focus</h3>
+          <p>Skup się na tym, co naprawdę ma znaczenie.</p>
+        </div>
 
-videos.forEach(video => {
-  const card = document.createElement("article");
-  card.className = "video-card";
+        <div class="benefit">
+          <h3>03. Growth</h3>
+          <p>Buduj dobre nawyki i rozwijaj się każdego dnia.</p>
+        </div>
+      </div>
+    </section>
 
-  const frame = document.createElement("div");
-  frame.className = "video-frame";
+    <section class="section">
+      <div class="mindset">
+        <div class="mindset-image"></div>
 
-  const iframe = document.createElement("iframe");
-  iframe.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(video.id);
-  iframe.title = video.title;
-  iframe.loading = "lazy";
-  iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
-  iframe.referrerPolicy = "strict-origin-when-cross-origin";
-  iframe.allowFullscreen = true;
+        <div>
+          <div class="eyebrow">A BETTER EVERYDAY</div>
+          <h2>Your future is built by what you do today.</h2>
+          <p>
+            Nie musisz zmieniać wszystkiego w jeden dzień.
+            Zacznij od małych kroków. Każda dobra decyzja
+            przybliża Cię do celu.
+          </p>
+          <a href="#produkty" class="button">POZNAJ NASZE E-BOOKI</a>
+        </div>
+      </div>
+    </section>
 
-  const info = document.createElement("div");
-  info.className = "video-info";
+    <section class="quote">
+      <h2>“Discipline creates the freedom that motivation cannot.”</h2>
+      <span>SIMPLELY MINDSET</span>
+    </section>
 
-  const tag = document.createElement("span");
-  tag.className = "product-tag";
-  tag.textContent = "SIMPLELY VIDEOS";
+    <section class="section faq" id="faq">
+      <div class="section-heading">
+        <div class="eyebrow">NEED TO KNOW</div>
+        <h2>Frequently asked questions.</h2>
+      </div>
 
-  const heading = document.createElement("h3");
-  heading.textContent = video.title;
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>Czym jest SIMPLELY?</h3>
+          <p>
+            SIMPLELY to projekt skupiony na produktywności,
+            motywacji, dyscyplinie i rozwoju osobistym.
+          </p>
+        </div>
 
-  const description = document.createElement("p");
-  description.textContent = video.description;
+        <div class="faq-item">
+          <h3>W jakim formacie są e-booki?</h3>
+          <p>
+            E-booki są przygotowane w formacie PDF.
+            Możesz otworzyć je na telefonie lub komputerze.
+          </p>
+        </div>
 
-  frame.appendChild(iframe);
-  info.append(tag, heading, description);
-  card.append(frame, info);
-  videoGrid.appendChild(card);
-});
-</script>
+        <div class="faq-item">
+          <h3>Jak pobrać e-book?</h3>
+          <p>
+            Wybierz interesujący Cię produkt i kliknij
+            przycisk „Pobierz e-book”.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Czy strona obsługuje płatności?</h3>
+          <p>
+            Obecna wersja jest demonstracyjna i nie obsługuje
+            jeszcze płatności online.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="about">
+        <div class="eyebrow">OUR PHILOSOPHY</div>
+        <h2>About SIMPLELY.</h2>
+        <p>
+          SIMPLELY powstało z prostej idei:
+          mniej chaosu, więcej jasności.
+          Wierzymy, że rozwój zaczyna się od małych decyzji,
+          dobrych nawyków i konsekwentnego działania.
+          Naszym celem jest tworzenie prostych materiałów,
+          które pomagają robić postępy każdego dnia.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="logo">SIMPLELY</div>
+    <p>LESS CHAOS. MORE CLARITY.</p>
+
+    <div class="footer-links">
+      <a href="#home">HOME</a>
+      <a href="#produkty">PRODUKTY</a>
+      <a href="#videos">VIDEOS</a>
+      <a href="#about">O MARCE</a>
+    </div>
+
+    <p>© 2026 SIMPLELY. All rights reserved.</p>
+  </footer>
+
+  <script>
+    /*
+      DODAWANIE FILMÓW:
+      Zmień id na identyfikator filmu z YouTube.
+    */
+
+    const videos = [
+      {
+        id: "8atK0pF4oJY",
+        title: "SIMPLELY — Video 01",
+        description: "Codzienna dawka motywacji i inspiracji."
+      }
+    ];
+
+    const videoGrid = document.getElementById("videoGrid");
+
+    videos.forEach(video => {
+      const card = document.createElement("article");
+      card.className = "video-card";
+
+      const frame = document.createElement("div");
+      frame.className = "video-frame";
+
+      const iframe = document.createElement("iframe");
+      iframe.src = "https://www.youtube-nocookie.com/embed/" +
+        encodeURIComponent(video.id);
+      iframe.title = video.title;
+      iframe.loading = "lazy";
+      iframe.allow =
+        "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      iframe.referrerPolicy = "strict-origin-when-cross-origin";
+      iframe.allowFullscreen = true;
+
+      const info = document.createElement("div");
+      info.className = "video-info";
+
+      const tag = document.createElement("span");
+      tag.className = "product-tag";
+      tag.textContent = "SIMPLELY VIDEOS";
+
+      const heading = document.createElement("h3");
+      heading.textContent = video.title;
+
+      const description = document.createElement("p");
+      description.textContent = video.description;
+
+      frame.appendChild(iframe);
+      info.append(tag, heading, description);
+      card.append(frame, info);
+      videoGrid.appendChild(card);
+    });
+  </script>
 
 </body>
 </html>
