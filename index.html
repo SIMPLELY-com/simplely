@@ -6,318 +6,711 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#f5f0e7">
   <title>SIMPLELY — Less chaos. More clarity.</title>
-  <meta name="description" content="SIMPLELY — proste narzędzia do lepszej organizacji, nauki i codziennego życia.">
+  <meta name="description" content="SIMPLELY — e-booki o produktywności, motywacji i dyscyplinie.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <style>
     :root {
       --cream: #f5f0e7;
-      --paper: #fffdf8;
+      --paper: #fffaf3;
       --ink: #25231f;
-      --gold: #b7a58b;
-      --line: #ded5c7;
+      --gold: #b79b75;
+      --line: #dfd4c5;
       --muted: #777166;
     }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
+
+    * {
+      box-sizing: border-box;
       margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
       background: var(--cream);
       color: var(--ink);
       font-family: "DM Sans", sans-serif;
     }
-    a { color: inherit; text-decoration: none; }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
     .announcement {
-      padding: 10px 16px;
+      padding: 11px;
       text-align: center;
       background: var(--ink);
-      color: var(--cream);
+      color: white;
       font-size: 10px;
-      letter-spacing: 2.5px;
+      letter-spacing: 3px;
     }
+
     header {
-      max-width: 1200px;
+      max-width: 1250px;
       margin: auto;
       padding: 25px 6%;
       display: flex;
-      align-items: center;
       justify-content: space-between;
+      align-items: center;
       border-bottom: 1px solid var(--line);
     }
+
     .logo {
       font-size: 25px;
-      font-weight: 700;
-      letter-spacing: 5px;
+      font-weight: 600;
+      letter-spacing: 6px;
     }
-    nav { display: flex; gap: 30px; font-size: 12px; }
-    nav a:hover { color: var(--gold); }
-    .hero {
-      max-width: 1200px;
-      margin: auto;
-      padding: 105px 6% 115px;
-      text-align: center;
+
+    nav {
+      display: flex;
+      gap: 30px;
+      font-size: 12px;
     }
-    .eyebrow {
+
+    nav a:hover {
       color: var(--gold);
+    }
+
+    .hero {
+      max-width: 1250px;
+      margin: auto;
+      padding: 80px 6%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 55px;
+    }
+
+    .eyebrow {
+      color: #a5855e;
       font-size: 10px;
       letter-spacing: 4px;
       text-transform: uppercase;
     }
-    h1 {
-      max-width: 850px;
-      margin: 25px auto;
+
+    h1, h2, h3 {
       font-family: "Playfair Display", serif;
-      font-size: clamp(48px, 8vw, 91px);
-      line-height: 1.06;
       font-weight: 500;
     }
-    .hero p {
-      max-width: 490px;
-      margin: 20px auto 35px;
-      color: var(--muted);
-      font-size: 15px;
-      line-height: 1.9;
+
+    h1 {
+      font-size: clamp(52px, 7vw, 88px);
+      line-height: 1.05;
+      margin: 24px 0;
     }
+
+    .hero p {
+      max-width: 450px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 2;
+      margin-bottom: 30px;
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: 480px;
+      object-fit: cover;
+      display: block;
+    }
+
     .button {
       display: inline-block;
       padding: 17px 30px;
       background: var(--ink);
       color: white;
-      font-size: 11px;
+      font-size: 10px;
       letter-spacing: 2px;
       text-transform: uppercase;
       transition: .25s;
+      border: none;
+      cursor: pointer;
     }
-    .button:hover { background: #76664f; transform: translateY(-2px); }
-    .separator {
-      width: 55px;
-      height: 1px;
-      margin: 0 auto;
-      background: var(--gold);
+
+    .button:hover {
+      background: #79664d;
+      transform: translateY(-2px);
     }
-    .product-section {
+
+    .products {
       padding: 90px 6%;
       background: var(--paper);
     }
-    .section-inner { max-width: 1000px; margin: auto; }
-    .section-heading { text-align: center; margin-bottom: 55px; }
-    h2 {
-      margin: 14px 0;
-      font-family: "Playfair Display", serif;
-      font-size: clamp(34px, 5vw, 51px);
-      font-weight: 500;
+
+    .section-inner {
+      max-width: 1150px;
+      margin: auto;
     }
-    .product {
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 55px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(36px, 5vw, 54px);
+      margin-top: 15px;
+    }
+
+    .section-heading p {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .product-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 65px;
-      align-items: center;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
     }
-    .book {
-      min-height: 420px;
+
+    .product-card {
+      background: var(--cream);
+      border: 1px solid var(--line);
+      padding: 18px;
+      transition: .25s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .cover {
+      height: 290px;
       display: flex;
       align-items: center;
       justify-content: center;
-      background: #e9e0d2;
-      padding: 45px;
+      padding: 20px;
+      background: #e5d7c4;
     }
-    .book-cover {
-      width: 230px;
-      min-height: 315px;
-      padding: 35px 24px;
-      background: #f9f5ed;
-      box-shadow: 15px 20px 35px #8e806b44;
+
+    .cover-inner {
+      width: 78%;
+      height: 90%;
+      padding: 25px 15px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       text-align: center;
-      border: 1px solid #d5c8b6;
+      align-items: center;
+      background: #f8f2e8;
+      border: 1px solid #d5c4ac;
+      box-shadow: 8px 12px 20px #6f5a4433;
     }
-    .book-cover .small {
+
+    .cover-inner .cover-brand {
       font-size: 9px;
       letter-spacing: 4px;
     }
-    .book-cover strong {
+
+    .cover-inner strong {
       font-family: "Playfair Display", serif;
-      font-size: 36px;
+      font-size: 30px;
       font-weight: 500;
-      line-height: 1.1;
+      line-height: 1.15;
     }
-    .book-cover .bottom {
+
+    .cover-inner small {
+      font-size: 8px;
+      letter-spacing: 2px;
+    }
+
+    .cover.motivation {
+      background: #c9b49b;
+    }
+
+    .cover.motivation .cover-inner {
+      background: #e9d8c3;
+    }
+
+    .cover.discipline {
+      background: #a99a85;
+    }
+
+    .cover.discipline .cover-inner {
+      background: #d7c7b1;
+    }
+
+    .product-card h3 {
+      font-size: 25px;
+      margin: 22px 0 10px;
+    }
+
+    .product-card p {
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.9;
+      min-height: 70px;
+    }
+
+    .price {
+      font-family: "Playfair Display", serif;
+      font-size: 27px;
+      margin: 17px 0;
+    }
+
+    .coming-soon {
+      display: inline-block;
+      padding: 12px 15px;
+      border: 1px solid var(--gold);
+      color: #8c7557;
       font-size: 9px;
       letter-spacing: 2px;
     }
-    .product-info .eyebrow { letter-spacing: 3px; }
-    .product-info h2 { font-size: 42px; }
-    .product-info p {
-      color: var(--muted);
-      font-size: 14px;
-      line-height: 1.9;
+
+    .benefits {
+      padding: 65px 6%;
+      background: #eee5d9;
     }
-    .features {
-      margin: 25px 0;
-      padding: 0;
-      list-style: none;
-      font-size: 13px;
-      line-height: 2.5;
-    }
-    .features li::before {
-      content: "—";
-      color: var(--gold);
-      margin-right: 12px;
-    }
-    .price {
-      margin: 25px 0;
-      font-family: "Playfair Display", serif;
-      font-size: 34px;
-    }
-    .note {
-      margin-top: 15px;
-      font-size: 10px;
-      color: var(--muted);
-    }
-    .values {
+
+    .benefit-grid {
       max-width: 1100px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 25px;
+      text-align: center;
+    }
+
+    .benefit h3 {
+      font-size: 21px;
+      margin: 15px 0 10px;
+    }
+
+    .benefit p {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.8;
+    }
+
+    .mindset {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: #e9ddce;
+    }
+
+    .mindset img {
+      width: 100%;
+      height: 480px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .mindset-content {
+      padding: 70px 10%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .mindset-content h2 {
+      font-size: clamp(38px, 5vw, 58px);
+      line-height: 1.15;
+      margin: 20px 0;
+    }
+
+    .mindset-content p {
+      color: #655f55;
+      font-size: 13px;
+      line-height: 2;
+      margin-bottom: 28px;
+    }
+
+    .quote {
+      padding: 90px 6%;
+      text-align: center;
+      background: var(--paper);
+    }
+
+    .quote h2 {
+      max-width: 750px;
+      margin: 20px auto;
+      font-size: clamp(35px, 5vw, 55px);
+      line-height: 1.2;
+    }
+
+    .quote p {
+      color: var(--muted);
+      font-size: 12px;
+      letter-spacing: 2px;
+    }
+
+    .about {
+      max-width: 850px;
       margin: auto;
       padding: 85px 6%;
       text-align: center;
     }
-    .value-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 35px;
-      margin-top: 45px;
+
+    .about h2 {
+      font-size: 44px;
+      margin: 18px 0;
     }
-    .value-grid h3 {
-      font-family: "Playfair Display", serif;
-      font-size: 23px;
-      font-weight: 500;
-    }
-    .value-grid p {
+
+    .about p {
       color: var(--muted);
-      font-size: 12px;
-      line-height: 1.8;
+      font-size: 13px;
+      line-height: 2;
     }
+
     footer {
-      padding: 35px 6%;
       background: var(--ink);
       color: var(--cream);
+      padding: 55px 6% 25px;
       text-align: center;
     }
-    footer .logo { font-size: 19px; }
-    footer p {
-      color: #b9b1a5;
-      font-size: 10px;
-      letter-spacing: 1px;
-      margin-top: 15px;
+
+    footer .logo {
+      font-size: 22px;
     }
-    @media (max-width: 700px) {
-      header { padding: 20px 5%; }
-      nav { gap: 14px; font-size: 10px; }
-      .logo { font-size: 19px; letter-spacing: 3px; }
-      .hero { padding: 80px 7%; }
-      .product { grid-template-columns: 1fr; gap: 35px; }
-      .book { min-height: 350px; }
-      .value-grid { grid-template-columns: 1fr; gap: 20px; }
-      .product-info h2 { font-size: 35px; }
+
+    footer p {
+      color: #c0b6a8;
+      font-size: 10px;
+      letter-spacing: 2px;
+      margin-top: 17px;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      margin: 30px 0;
+      font-size: 11px;
+    }
+
+    .copyright {
+      border-top: 1px solid #514b43;
+      padding-top: 22px;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 800px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 65px 7%;
+      }
+
+      .hero p {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-image img {
+        height: 330px;
+      }
+
+      .product-grid {
+        grid-template-columns: 1fr;
+        max-width: 430px;
+        margin: auto;
+      }
+
+      .benefit-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .mindset {
+        grid-template-columns: 1fr;
+      }
+
+      .mindset img {
+        height: 330px;
+      }
+
+      .mindset-content {
+        padding: 55px 8%;
+      }
+    }
+
+    @media (max-width: 500px) {
+      header {
+        padding: 20px 5%;
+        flex-wrap: wrap;
+        gap: 18px;
+      }
+
+      .logo {
+        font-size: 20px;
+      }
+
+      nav {
+        gap: 16px;
+        font-size: 10px;
+      }
+
+      .hero {
+        padding: 55px 6%;
+      }
+
+      .hero-image img {
+        height: 260px;
+      }
+
+      .benefit-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 15px;
+      }
+
+      .products {
+        padding: 65px 6%;
+      }
+
+      .footer-links {
+        flex-wrap: wrap;
+      }
     }
   </style>
 </head>
+
 <body>
-  <div class="announcement">SIMPLE IDEAS. BETTER EVERYDAY.</div>
+
+  <div class="announcement">
+    SIMPLE IDEAS. BETTER EVERYDAY.
+  </div>
 
   <header>
     <a class="logo" href="#">SIMPLELY</a>
+
     <nav>
-      <a href="#o-nas">O MARCE</a>
-      <a href="#produkt">PRODUKT</a>
+      <a href="#">HOME</a>
+      <a href="#produkty">PRODUKTY</a>
+      <a href="#onas">O MARCE</a>
     </nav>
   </header>
 
   <main>
+
+    <!-- HERO -->
     <section class="hero">
-      <div class="eyebrow">A simpler way to live</div>
-      <h1>Less chaos.<br>More clarity.</h1>
-      <p>
-        Mniej chaosu. Więcej przestrzeni na to, co naprawdę ważne.
-        Odkryj proste narzędzia, które pomagają uporządkować codzienność.
-      </p>
-      <a class="button" href="#produkt">Odkryj produkt</a>
+      <div>
+        <div class="eyebrow">A simpler way to live</div>
+
+        <h1>
+          Less chaos.<br>
+          More clarity.
+        </h1>
+
+        <p>
+          Proste narzędzia, które pomagają budować dobre nawyki,
+          rozwijać dyscyplinę i realizować własne cele.
+          Zacznij zmieniać swoją codzienność małymi krokami.
+        </p>
+
+        <a class="button" href="#produkty">
+          Odkryj kolekcję →
+        </a>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85"
+          alt="Eleganckie minimalistyczne miejsce do pracy"
+          loading="eager">
+      </div>
     </section>
 
-    <div class="separator"></div>
-
-    <section class="product-section" id="produkt">
+    <!-- PRODUCTS -->
+    <section class="products" id="produkty">
       <div class="section-inner">
+
         <div class="section-heading">
           <div class="eyebrow">The SIMPLELY collection</div>
-          <h2>Poznaj nasz pierwszy produkt</h2>
+          <h2>Invest in yourself.</h2>
+          <p>Wiedza, która pomaga zmieniać codzienność.</p>
         </div>
 
-        <div class="product">
-          <div class="book">
-            <div class="book-cover">
-              <span class="small">SIMPLELY</span>
-              <strong>System<br>Produktywności</strong>
-              <span class="bottom">LESS CHAOS · MORE CLARITY</span>
-            </div>
-          </div>
+        <div class="product-grid">
 
-          <div class="product-info">
-            <div class="eyebrow">Digital guide · E-book</div>
-            <h2>System Produktywności</h2>
+          <!-- PRODUCT 1 -->
+          <article class="product-card">
+            <div class="cover">
+              <div class="cover-inner">
+                <span class="cover-brand">SIMPLELY</span>
+                <strong>System<br>Produktywności</strong>
+                <small>PLAN. ORGANIZUJ. DZIAŁAJ.</small>
+              </div>
+            </div>
+
+            <h3>System Produktywności</h3>
+
             <p>
-              Praktyczny przewodnik, który pomoże Ci lepiej planować,
-              organizować naukę i codzienne zadania oraz budować dobre nawyki.
+              Praktyczny przewodnik, który pomoże Ci lepiej
+              planować, organizować naukę i codzienne zadania.
             </p>
-            <ul class="features">
-              <li>Proste planowanie dnia</li>
-              <li>Lepsza organizacja nauki</li>
-              <li>Priorytety i codzienne nawyki</li>
-              <li>Praktyczne strony do planowania</li>
-            </ul>
+
             <div class="price">15 zł</div>
-            <a class="button" href="SIMPLELY_System_Produktywnosci.pdf" download>
+
+            <a class="button"
+               href="SIMPLELY_System_Produktywnosci.pdf"
+               download>
               Pobierz e-book
             </a>
-            <div class="note">
-              Wersja demonstracyjna strony. Przycisk udostępnia plik PDF;
-              nie jest to system płatności ani zamówień.
+          </article>
+
+          <!-- PRODUCT 2 -->
+          <article class="product-card">
+            <div class="cover motivation">
+              <div class="cover-inner">
+                <span class="cover-brand">SIMPLELY</span>
+                <strong>Motywacja<br>na Co Dzień</strong>
+                <small>SMALL STEPS. BIG CHANGES.</small>
+              </div>
             </div>
-          </div>
+
+            <h3>Motywacja na Co Dzień</h3>
+
+            <p>
+              Inspirujące wskazówki, które pomogą Ci odnaleźć
+              energię do działania i konsekwentnie realizować cele.
+            </p>
+
+            <div class="price">Wkrótce</div>
+
+            <span class="coming-soon">COMING SOON</span>
+          </article>
+
+          <!-- PRODUCT 3 -->
+          <article class="product-card">
+            <div class="cover discipline">
+              <div class="cover-inner">
+                <span class="cover-brand">SIMPLELY</span>
+                <strong>Dyscyplina<br>to Wolność</strong>
+                <small>FOCUS. CONSISTENCY. GROWTH.</small>
+              </div>
+            </div>
+
+            <h3>Dyscyplina to Wolność</h3>
+
+            <p>
+              Poznaj sposoby budowania nawyków, systematyczności
+              i lepszej organizacji własnego czasu.
+            </p>
+
+            <div class="price">Wkrótce</div>
+
+            <span class="coming-soon">COMING SOON</span>
+          </article>
+
         </div>
       </div>
     </section>
 
-    <section class="values" id="o-nas">
-      <div class="eyebrow">Our philosophy</div>
-      <h2>Mniej, ale lepiej.</h2>
-      <p style="color:var(--muted);font-size:14px;line-height:1.9;max-width:560px;margin:20px auto">
-        W SIMPLELY wierzymy, że dobra organizacja nie musi być skomplikowana.
-        Liczą się proste rozwiązania, przejrzystość i świadome działanie.
-      </p>
-      <div class="value-grid">
-        <div>
+    <!-- BENEFITS -->
+    <section class="benefits">
+      <div class="benefit-grid">
+
+        <div class="benefit">
+          <h3>01</h3>
           <h3>Prostota</h3>
-          <p>Bez zbędnego chaosu i niepotrzebnych komplikacji.</p>
+          <p>Bez zbędnych komplikacji i chaosu.</p>
         </div>
-        <div>
+
+        <div class="benefit">
+          <h3>02</h3>
+          <h3>Rozwój</h3>
+          <p>Małe kroki prowadzą do nowych możliwości.</p>
+        </div>
+
+        <div class="benefit">
+          <h3>03</h3>
+          <h3>Konsekwencja</h3>
+          <p>Buduj dobre nawyki dzień po dniu.</p>
+        </div>
+
+        <div class="benefit">
+          <h3>04</h3>
           <h3>Przejrzystość</h3>
-          <p>Wszystko, czego potrzebujesz, w jednym miejscu.</p>
+          <p>Praktyczna wiedza w prostej formie.</p>
         </div>
-        <div>
-          <h3>Codzienność</h3>
-          <p>Małe kroki, które pomagają lepiej organizować dzień.</p>
-        </div>
+
       </div>
     </section>
+
+    <!-- MOTIVATION -->
+    <section class="mindset">
+
+      <img
+        src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=85"
+        alt="Górski krajobraz o wschodzie słońca"
+        loading="lazy">
+
+      <div class="mindset-content">
+        <div class="eyebrow">SIMPLELY mindset</div>
+
+        <h2>
+          Małe kroki.<br>
+          Wielkie zmiany.
+        </h2>
+
+        <p>
+          Nie musisz robić wszystkiego od razu.
+          Nie musisz być idealny.
+          Wystarczy, że zaczniesz i będziesz konsekwentnie
+          pracować nad tym, co jest dla Ciebie ważne.
+        </p>
+
+        <a class="button" href="#produkty">
+          Zacznij od dziś →
+        </a>
+      </div>
+
+    </section>
+
+    <!-- QUOTE -->
+    <section class="quote">
+      <div class="eyebrow">A thought to remember</div>
+
+      <h2>
+        „Nie czekaj na idealny moment.
+        Zacznij od tego, co masz.”
+      </h2>
+
+      <p>YOUR JOURNEY. YOUR PACE.</p>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="onas">
+      <div class="eyebrow">About SIMPLELY</div>
+
+      <h2>Mniej, ale lepiej.</h2>
+
+      <p>
+        SIMPLELY powstało z prostej idei:
+        rozwój osobisty nie musi być skomplikowany.
+        Tworzymy praktyczne materiały, które pomagają
+        lepiej organizować czas, budować nawyki
+        i świadomie pracować nad własnymi celami.
+        <br><br>
+        Mniej chaosu. Więcej jasności. Więcej działania.
+      </p>
+    </section>
+
   </main>
 
+  <!-- FOOTER -->
   <footer>
     <div class="logo">SIMPLELY</div>
+
     <p>LESS CHAOS. MORE CLARITY.</p>
-    <p>© 2026 SIMPLELY</p>
+
+    <div class="footer-links">
+      <a href="#">HOME</a>
+      <a href="#produkty">PRODUKTY</a>
+      <a href="#onas">O MARCE</a>
+    </div>
+
+    <p class="copyright">
+      © 2026 SIMPLELY. Wszystkie prawa zastrzeżone.
+    </p>
   </footer>
+
 </body>
 </html>
