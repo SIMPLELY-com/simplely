@@ -1,1 +1,306 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f0e7">
+  <title>SIMPLELY — Course</title>
+  <meta name="description" content="SIMPLELY audio course — Potęga Dyscypliny.">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f0e7;
+      color: #171717;
+    }
+
+    header {
+      padding: 22px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #f5f0e7;
+      border-bottom: 1px solid #e5dfd4;
+    }
+
+    .logo {
+      color: #171717;
+      text-decoration: none;
+      font-weight: 800;
+      letter-spacing: 4px;
+      font-size: 20px;
+    }
+
+    nav a {
+      color: #171717;
+      text-decoration: none;
+      margin-left: 25px;
+      font-size: 11px;
+      letter-spacing: 2px;
+      font-weight: bold;
+    }
+
+    .audio-course {
+      padding: 75px 20px;
+      background: #f5f0e7;
+      color: #171717;
+    }
+
+    .audio-course .section-heading {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .audio-course .eyebrow {
+      letter-spacing: 3px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .audio-course .section-heading h2 {
+      font-size: clamp(27px, 5vw, 42px);
+      margin: 15px 0;
+    }
+
+    .audio-card {
+      max-width: 950px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      background: #fff;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 15px 45px #00000012;
+    }
+
+    .audio-cover {
+      background: #171717;
+      color: #e9dfcb;
+      min-height: 430px;
+      padding: 35px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .audio-cover span {
+      letter-spacing: 5px;
+      font-size: 12px;
+    }
+
+    .audio-cover h3 {
+      font-size: clamp(30px, 5vw, 48px);
+      line-height: 1.1;
+      letter-spacing: 2px;
+    }
+
+    .audio-cover p {
+      font-size: 10px;
+      letter-spacing: 3px;
+    }
+
+    .audio-content {
+      padding: 30px;
+    }
+
+    .audio-content > p {
+      color: #777;
+      line-height: 1.7;
+    }
+
+    .audio-content audio {
+      width: 100%;
+      margin: 15px 0 20px;
+    }
+
+    .audio-lesson {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      padding: 15px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    .audio-lesson > span:first-child {
+      font-size: 13px;
+      color: #9a886b;
+    }
+
+    .audio-lesson div {
+      flex: 1;
+    }
+
+    .audio-lesson strong {
+      display: block;
+      font-size: 13px;
+    }
+
+    .audio-lesson small {
+      display: block;
+      color: #888;
+      margin-top: 5px;
+    }
+
+    .audio-buy {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      margin-top: 25px;
+      flex-wrap: wrap;
+    }
+
+    .audio-buy h3 {
+      margin: 5px 0;
+      font-size: 27px;
+    }
+
+    .audio-button {
+      background: #171717;
+      color: white;
+      text-decoration: none;
+      padding: 15px 22px;
+      border-radius: 5px;
+      font-size: 11px;
+      letter-spacing: 1px;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: #777;
+    }
+
+    @media(max-width: 650px) {
+      header {
+        padding: 18px 5%;
+      }
+
+      nav a {
+        margin-left: 12px;
+      }
+
+      .audio-card {
+        grid-template-columns: 1fr;
+      }
+
+      .audio-cover {
+        min-height: 260px;
+      }
+
+      .audio-content {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <a class="logo" href="index.html">SIMPLELY</a>
+  <nav>
+    <a href="index.html">HOME</a>
+    <a href="course.html">COURSE</a>
+  </nav>
+</header>
+
+<main>
+  <section class="audio-course">
+    <div class="section-heading">
+      <span class="eyebrow">SIMPLELY COURSE</span>
+      <h2>Learn. Grow. Stay consistent.</h2>
+      <p>Knowledge and inspiration. Lesson by lesson.</p>
+    </div>
+
+    <div class="audio-card">
+      <div class="audio-cover">
+        <span>SIMPLELY</span>
+        <h3>POTĘGA<br>DYSCYPLINY</h3>
+        <p>LESS CHAOS. MORE CLARITY.</p>
+      </div>
+
+      <div class="audio-content">
+        <span class="eyebrow">AUDIO COURSE • 5 LESSONS</span>
+        <h3>Potęga Dyscypliny</h3>
+        <p>Five lessons to help you build better habits,
+        plan your days and take consistent action.</p>
+
+        <div class="audio-lesson">
+          <span>01</span>
+          <div>
+            <strong>Stop Waiting for Motivation</strong>
+            <small>Free preview</small>
+          </div>
+        </div>
+
+        <audio controls preload="metadata">
+          <source src="./lekcja-1.mp3.mp3" type="audio/mpeg">
+          Your browser does not support audio.
+        </audio>
+
+        <div class="audio-lesson locked">
+          <span>02</span>
+          <div>
+            <strong>Build Daily Habits</strong>
+            <small>Full course access</small>
+          </div>
+          <span>🔒</span>
+        </div>
+
+        <div class="audio-lesson locked">
+          <span>03</span>
+          <div>
+            <strong>Overcome Procrastination</strong>
+            <small>Full course access</small>
+          </div>
+          <span>🔒</span>
+        </div>
+
+        <div class="audio-lesson locked">
+          <span>04</span>
+          <div>
+            <strong>Stick to Your Plan</strong>
+            <small>Full course access</small>
+          </div>
+          <span>🔒</span>
+        </div>
+
+        <div class="audio-lesson locked">
+          <span>05</span>
+          <div>
+            <strong>Become Consistent</strong>
+            <small>Full course access</small>
+          </div>
+          <span>🔒</span>
+        </div>
+
+        <div class="audio-buy">
+          <div>
+            <small>FULL AUDIO COURSE</small>
+            <h3>29 zł</h3>
+          </div>
+          <a href="index.html#order" class="audio-button">ORDER COURSE</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  SIMPLELY — LESS CHAOS. MORE CLARITY.
+</footer>
+
+</body>
+</html>
+
