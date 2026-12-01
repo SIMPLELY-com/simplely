@@ -496,6 +496,72 @@
         padding: 75px 7%;
       }
     }
+    
+.order-form {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #fffdf9;
+  padding: 35px;
+  border: 1px solid rgba(37,35,31,.1);
+}
+
+.order-form label {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin: 18px 0 8px;
+}
+
+.order-form input:not([type="checkbox"]),
+.order-form select,
+.order-form textarea {
+  width: 100%;
+  padding: 14px;
+  background: #f5f0e7;
+  border: 1px solid #ded8ce;
+  font: inherit;
+  color: #25231f;
+  outline: none;
+}
+
+.order-form input:focus,
+.order-form select:focus,
+.order-form textarea:focus {
+  border-color: #b7a58b;
+}
+
+.order-form .privacy-check {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  line-height: 1.5;
+  color: #77736c;
+  letter-spacing: 0;
+}
+
+.order-form .privacy-check input {
+  margin-top: 4px;
+}
+
+.order-form button {
+  width: 100%;
+  margin-top: 22px;
+  font-family: inherit;
+}
+
+.form-note {
+  margin-top: 18px;
+  color: #77736c;
+  font-size: 11px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .order-form {
+    padding: 22px;
+  }
+}
+
   </style>
 </head>
 
@@ -746,6 +812,72 @@
     </a>
   </div>
 </section>
+    
+<section class="section" id="order">
+  <div class="section-heading">
+    <div class="eyebrow">SIMPLELY DIRECT ORDER</div>
+    <h2>Get your e-book.</h2>
+    <p>Wybierz produkt i wyślij zamówienie. Skontaktujemy się z Tobą w sprawie płatności.</p>
+  </div>
+
+  <form
+    action="https://formspree.io/f/xjywngal"
+    method="POST"
+    class="order-form"
+  >
+    <label for="customer-name">Imię</label>
+    <input
+      id="customer-name"
+      type="text"
+      name="Imię"
+      placeholder="Twoje imię"
+      maxlength="60"
+      required
+    >
+
+    <label for="customer-email">Adres e-mail</label>
+    <input
+      id="customer-email"
+      type="email"
+      name="email"
+      placeholder="twoj@email.com"
+      maxlength="254"
+      required
+    >
+
+    <label for="product">Wybierz e-book</label>
+    <select id="product" name="Wybrany e-book" required>
+      <option value="">Wybierz produkt</option>
+      <option value="System Produktywności — 15 zł">System Produktywności — 15 zł</option>
+      <option value="Motywacja na Co Dzień — 15 zł">Motywacja na Co Dzień — 15 zł</option>
+      <option value="Dyscyplina to Wolność — 15 zł">Dyscyplina to Wolność — 15 zł</option>
+    </select>
+
+    <label for="message">Wiadomość (opcjonalnie)</label>
+    <textarea
+      id="message"
+      name="Wiadomość"
+      placeholder="Dodatkowe informacje..."
+      maxlength="500"
+      rows="4"
+    ></textarea>
+
+    <input type="hidden" name="_subject" value="Nowe zamówienie SIMPLELY">
+
+    <label class="privacy-check">
+      <input type="checkbox" name="Potwierdzenie" value="Zapoznałem się z informacją o przetwarzaniu danych" required>
+      Zapoznałem/am się z informacją o przetwarzaniu danych w celu obsługi zamówienia.
+    </label>
+
+    <button class="button" type="submit">WYŚLIJ ZAMÓWIENIE</button>
+
+    <p class="form-note">
+      Wysłanie formularza nie oznacza jeszcze zakupu.
+      Szczegóły płatności i realizacji ustalimy e-mailowo.
+    </p>
+  </form>
+</section>
+
   </main>
 
   <footer>
