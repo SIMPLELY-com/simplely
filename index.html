@@ -560,6 +560,85 @@
         padding: 22px;
       }
     }
+    ```css
+.trading-section {
+  padding: 90px 8%;
+  background: #0b0b0b;
+  color: #f5f0e7;
+}
+
+.trading-header {
+  text-align: center;
+  margin-bottom: 65px;
+}
+
+.trading-header span,
+.trading-card span {
+  color: #c9a45c;
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+.trading-header h2 {
+  font-size: 38px;
+  margin: 18px 0;
+  color: #d4ad61;
+}
+
+.trading-header p,
+.trading-card p {
+  color: #aaa;
+  line-height: 1.7;
+}
+
+.trading-subtitle {
+  margin: 45px 0 25px;
+  color: #d4ad61;
+  letter-spacing: 2px;
+}
+
+.trading-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.trading-card {
+  background: #151515;
+  border: 1px solid #39301e;
+  padding: 28px;
+  border-radius: 8px;
+  transition: .3s;
+}
+
+.trading-card:hover {
+  border-color: #d4ad61;
+  transform: translateY(-4px);
+}
+
+.trading-card h3 {
+  margin: 20px 0 12px;
+}
+
+.trading-card strong {
+  display: block;
+  margin-top: 20px;
+  color: #d4ad61;
+  font-size: 20px;
+}
+
+.trading-disclaimer {
+  color: #888;
+  font-size: 12px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+@media(max-width:600px) {
+  .trading-section { padding: 65px 6%; }
+  .trading-header h2 { font-size: 29px; }
+}
+```
   </style>
 </head>
 
@@ -1069,7 +1148,76 @@
         </p>
       </form>
     </section>
+    ```html
+<section id="trading" class="trading-section">
+  <div class="trading-header">
+    <span>NEW CATEGORY</span>
+    <h2>TRADING ACADEMY</h2>
+    <p>Learn the markets. Understand the charts. Build your knowledge.</p>
+  </div>
 
+  <h3 class="trading-subtitle">TRADING E-BOOKS</h3>
+
+  <div class="trading-grid">
+    <div class="trading-card">
+      <span>E-BOOK 01</span>
+      <h3>Trading From Zero</h3>
+      <p>Complete beginner's guide to financial markets.</p>
+      <strong>15 zł</strong>
+    </div>
+
+    <div class="trading-card">
+      <span>E-BOOK 02</span>
+      <h3>Technical Analysis</h3>
+      <p>Learn charts, trends and technical indicators.</p>
+      <strong>19 zł</strong>
+    </div>
+
+    <div class="trading-card">
+      <span>E-BOOK 03</span>
+      <h3>Forex Fundamentals</h3>
+      <p>Understand currency pairs and the Forex market.</p>
+      <strong>19 zł</strong>
+    </div>
+
+    <div class="trading-card">
+      <span>E-BOOK 04</span>
+      <h3>Crypto Basics</h3>
+      <p>Discover blockchain and cryptocurrency fundamentals.</p>
+      <strong>19 zł</strong>
+    </div>
+  </div>
+
+  <h3 class="trading-subtitle">TRADING COURSES</h3>
+
+  <div class="trading-grid">
+    <div class="trading-card">
+      <span>COURSE 01</span>
+      <h3>Trading Fundamentals</h3>
+      <p>Learn the foundations of financial markets step by step.</p>
+      <strong>29 zł</strong>
+    </div>
+
+    <div class="trading-card">
+      <span>COURSE 02</span>
+      <h3>Forex Academy</h3>
+      <p>Explore currency markets, pips, spreads and more.</p>
+      <strong>39 zł</strong>
+    </div>
+
+    <div class="trading-card">
+      <span>COURSE 03</span>
+      <h3>Crypto Academy</h3>
+      <p>Understand digital assets and blockchain technology.</p>
+      <strong>39 zł</strong>
+    </div>
+  </div>
+
+  <p class="trading-disclaimer">
+    All materials are educational only. No guaranteed profits or investment signals.
+  </p>
+</section>
+```
   </main>
 
   <footer>
