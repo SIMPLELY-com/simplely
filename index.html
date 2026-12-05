@@ -136,6 +136,55 @@ footer p{color:#c4beb3;font-size:12px;margin-top:10px}
  .trading-section{padding:65px 6%}
  .trading-header h2{font-size:29px}
 }
+
+/* TRADING TERMINAL — dark professional interface */
+.trading-section{background:#070a0d;color:#eef3f1;position:relative;overflow:hidden}
+.trading-section:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0%,rgba(0,214,143,.10),transparent 55%);pointer-events:none}
+.trading-section>*{position:relative}
+.trading-header span,.trading-card span{color:#00d68f}
+.trading-header h2{color:#f2f7f5;letter-spacing:2px}
+.trading-header p{color:#94a39e}
+.trading-terminal{max-width:1180px;margin:0 auto 65px;background:#0d1317;border:1px solid #1d3430;border-radius:14px;padding:22px;box-shadow:0 25px 70px #0007}
+.terminal-top{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;margin-bottom:20px}
+.terminal-label{font-size:10px;letter-spacing:2px;color:#82948d}
+.demo-pill{font-size:9px;letter-spacing:1.5px;color:#00d68f;border:1px solid #17684d;padding:7px 10px;border-radius:30px}
+.terminal-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:18px}
+.terminal-stat{background:#111b20;border:1px solid #1b2b2d;padding:14px;border-radius:8px}
+.terminal-stat small{display:block;color:#80918b;font-size:10px;letter-spacing:1px;margin-bottom:7px}
+.terminal-stat strong{font-size:18px;color:#edf6f2;font-weight:600}
+.terminal-stat .positive{color:#00d68f}
+.terminal-main{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:15px}
+.chart-panel,.watch-panel{background:#0a1014;border:1px solid #1b2b2d;border-radius:9px;padding:15px;min-width:0}
+.chart-head{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.chart-head strong{font-size:14px;letter-spacing:1px}
+.chart-head span{font-size:10px;color:#82948d}
+.chart-tabs{display:flex;gap:6px;flex-wrap:wrap}
+.chart-tabs span{padding:5px 8px;border:1px solid #253638;border-radius:4px;color:#9eada7;font-size:9px}
+.chart-wrap{height:260px;position:relative;background:linear-gradient(#0b1417 1px,transparent 1px),linear-gradient(90deg,#0b1417 1px,transparent 1px);background-size:100% 25%,12.5% 100%;border-bottom:1px solid #233337;overflow:hidden}
+.chart-wrap svg{width:100%;height:100%;display:block}
+.chart-legend{display:flex;gap:16px;margin-top:12px;color:#83948d;font-size:10px}
+.chart-legend i{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px}
+.watch-panel h3{font-family:"DM Sans",sans-serif;font-size:11px;letter-spacing:1.5px;margin-bottom:14px;color:#aab8b2}
+.market-row{display:flex;justify-content:space-between;gap:8px;padding:13px 0;border-bottom:1px solid #1b292c}
+.market-row:last-child{border:0}
+.market-row b{display:block;font-size:12px;color:#e7efeb}
+.market-row small{font-size:9px;color:#71817b}
+.market-price{text-align:right;font-size:11px;color:#e7efeb}
+.market-change{display:block;font-size:9px;color:#00d68f;margin-top:3px}
+.market-change.down{color:#ff6677}
+.terminal-foot{margin-top:14px;color:#8b9b94;font-size:9px;line-height:1.6}
+.trading-subtitle{color:#00d68f;border-bottom:1px solid #1b3430;padding-bottom:12px}
+.trading-card{background:#0d1418;border:1px solid #1c3430;border-radius:9px}
+.trading-card:hover{border-color:#00d68f;box-shadow:0 12px 30px #00d68f12}
+.trading-card h3{color:#f1f5f3}
+.trading-card p{color:#94a39e}
+.trading-card strong{color:#00d68f}
+.trading-order-button{background:#00d68f;border-color:#00d68f;color:#06110d}
+.trading-order-button:hover{background:transparent;color:#00d68f}
+.trading-disclaimer{color:#8b9b94}
+@media(max-width:850px){.terminal-main{grid-template-columns:1fr}.watch-panel{display:grid;grid-template-columns:repeat(2,1fr);gap:0 15px}.watch-panel h3{grid-column:1/-1}.terminal-stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.trading-terminal{padding:13px}.terminal-stats{gap:7px}.terminal-stat{padding:10px}.terminal-stat strong{font-size:15px}.chart-wrap{height:210px}.watch-panel{grid-template-columns:1fr 1fr}.chart-head{align-items:flex-start;flex-direction:column}}
+
 </style>
 </head>
 
@@ -246,6 +295,50 @@ footer p{color:#c4beb3;font-size:12px;margin-top:10px}
 <span>NEW CATEGORY</span>
 <h2>TRADING ACADEMY</h2>
 <p>Learn the markets. Understand the charts. Build your knowledge.</p>
+</div>
+
+
+<div class="trading-terminal">
+  <div class="terminal-top">
+    <div>
+      <div class="terminal-label">SIMPLELY MARKET TERMINAL</div>
+      <strong style="display:block;margin-top:5px;font-size:17px;letter-spacing:1px">MARKET OVERVIEW</strong>
+    </div>
+    <span class="demo-pill">● DEMO DATA — EDUCATIONAL</span>
+  </div>
+
+  <div class="terminal-stats">
+    <div class="terminal-stat"><small>MARKET STATUS</small><strong class="positive">SIMULATION</strong></div>
+    <div class="terminal-stat"><small>CHART TYPE</small><strong>CANDLESTICK</strong></div>
+    <div class="terminal-stat"><small>TIMEFRAME</small><strong>1D</strong></div>
+    <div class="terminal-stat"><small>RISK MODE</small><strong>NO REAL MONEY</strong></div>
+  </div>
+
+  <div class="terminal-main">
+    <div class="chart-panel">
+      <div class="chart-head">
+        <div><strong>BTC / USD</strong><br><span>BITCOIN · ILLUSTRATIVE CHART</span></div>
+        <div class="chart-tabs"><span>1H</span><span>4H</span><span style="color:#00d68f;border-color:#17684d">1D</span><span>1W</span></div>
+      </div>
+      <div class="chart-wrap">
+        <svg id="tradingChart" viewBox="0 0 760 260" preserveAspectRatio="none" role="img" aria-label="Demonstracyjny wykres świecowy BTC"></svg>
+      </div>
+      <div class="chart-legend">
+        <span><i style="background:#00d68f"></i>Wzrost</span>
+        <span><i style="background:#ff6677"></i>Spadek</span>
+        <span>Wykres poglądowy</span>
+      </div>
+    </div>
+
+    <aside class="watch-panel">
+      <h3>MARKET WATCHLIST</h3>
+      <div class="market-row"><div><b>BTC / USD</b><small>CRYPTO</small></div><div class="market-price">DEMO<span class="market-change">+2.4%</span></div></div>
+      <div class="market-row"><div><b>ETH / USD</b><small>CRYPTO</small></div><div class="market-price">DEMO<span class="market-change">+1.1%</span></div></div>
+      <div class="market-row"><div><b>EUR / USD</b><small>FOREX</small></div><div class="market-price">DEMO<span class="market-change down">−0.3%</span></div></div>
+      <div class="market-row"><div><b>GOLD</b><small>COMMODITY</small></div><div class="market-price">DEMO<span class="market-change">+0.6%</span></div></div>
+      <p class="terminal-foot">Wartości i wykres są wyłącznie przykładową wizualizacją. Nie przedstawiają aktualnych notowań ani rekomendacji.</p>
+    </aside>
+  </div>
 </div>
 
 <h3 class="trading-subtitle">TRADING E-BOOKS</h3>
@@ -503,6 +596,40 @@ document.querySelectorAll("[data-product]").forEach(link => {
     }
   });
 });
+
+
+/* Demonstracyjny wykres świecowy — dane syntetyczne, nie notowania */
+(function drawDemoCandles(){
+  const svg = document.getElementById("tradingChart");
+  if (!svg) return;
+  const ns = "http://www.w3.org/2000/svg";
+  let previous = 132;
+  for (let i = 0; i < 48; i++) {
+    const drift = Math.sin(i * 0.43) * 5 + Math.cos(i * 0.17) * 2;
+    const open = previous;
+    const close = Math.max(35, Math.min(210, open + drift + Math.sin(i * 1.91) * 10));
+    const high = Math.min(225, Math.max(open, close) + 5 + (i % 5) * 1.8);
+    const low = Math.max(25, Math.min(open, close) - 5 - (i % 4) * 1.7);
+    const color = close >= open ? "#00d68f" : "#ff6677";
+    const x = 12 + i * 15.4;
+    const wick = document.createElementNS(ns, "line");
+    wick.setAttribute("x1", x + 4);
+    wick.setAttribute("x2", x + 4);
+    wick.setAttribute("y1", 260 - high);
+    wick.setAttribute("y2", 260 - low);
+    wick.setAttribute("stroke", color);
+    wick.setAttribute("stroke-width", "1.5");
+    const body = document.createElementNS(ns, "rect");
+    body.setAttribute("x", x);
+    body.setAttribute("y", 260 - Math.max(open, close));
+    body.setAttribute("width", "8");
+    body.setAttribute("height", Math.max(3, Math.abs(close - open)));
+    body.setAttribute("fill", color);
+    body.setAttribute("rx", "1");
+    svg.append(wick, body);
+    previous = close;
+  }
+})();
 
 /* Wczytywanie filmów YouTube */
 videos.forEach(video => {
